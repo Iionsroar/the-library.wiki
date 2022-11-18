@@ -5,5 +5,5 @@
 
 
 ### References
-1. [Project-Based](https://docs.expo.dev/tutorial/build-a-screen/)
+1. [Project-Based](https://docs.expo.dev/tutorial/image-picker/)
 2. [Concepts](https://reactnative.dev/docs/intro-react-native-components)
