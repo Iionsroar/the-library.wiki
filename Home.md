@@ -1,4 +1,4 @@
-### [11242022] Next Plans 
+### Next Plans [11242022]
 - [Creating a New Architecture App](https://reactnative.dev/docs/the-new-architecture/use-app-template)
     - By [setting up development environment](https://reactnative.dev/docs/environment-setup), this time using the react native CLI
 
