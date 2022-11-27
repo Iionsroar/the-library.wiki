@@ -4,6 +4,12 @@
     - By [setting up development environment](https://reactnative.dev/docs/environment-setup), this time using the react native CLI
 
 
+### Predecessors
+- Odin
+    - Little information on devs
+    - Saved profiles (e.g. ig, twt) are not rendered properly
+
+
 ### Modules
 1. Home Screen
      - Components: Latest-clip-preview, Access-clipboard-button, Tags-selection
