@@ -1,5 +1,6 @@
-### Next Plans [11242022]
-- [Creating a New Architecture App](https://reactnative.dev/docs/the-new-architecture/use-app-template)
+### Next Plans
+- [11272022] Evaluate Raindrop.io and determine if will continue w/ this project
+- [11242022] [Creating a New Architecture App](https://reactnative.dev/docs/the-new-architecture/use-app-template)
     - By [setting up development environment](https://reactnative.dev/docs/environment-setup), this time using the react native CLI
 
 
